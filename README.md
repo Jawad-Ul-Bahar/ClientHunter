@@ -77,17 +77,30 @@ Every lead lives in a **local SQLite database** — lead data never leaves the m
 
 ## 📸 Screenshots
 
-> Screenshots and the demo video are being added to this showcase. All data shown is sample/demo data.
+> All data shown is sample/demo data, and contact details (phone numbers and emails) are blurred for privacy.
 
-| Leads — search, score & categories | Pipeline — one card per stage | Lead detail — message ready to send |
-|---|---|---|
-| Map + Social search, quality gate, scored leads with source/confidence badges | Hottest lead leads each stage; click to open the full stage page | Score reasons, one-click WhatsApp draft, email state, free audit |
+### Leads — search, score & categories
+Map + Social search, quality gate, scored leads with source/confidence badges.
+
+![ClientHunter Leads page — scored leads with search and filters, contact details blurred](screenshots/01-leads.png)
+
+### Pipeline — one card per stage
+The hottest lead leads each stage; click a stage to open it as a full page of lead cards.
+
+![ClientHunter Pipeline page — one card per stage led by its hottest lead](screenshots/02-pipeline.png)
+
+### Lead detail — message ready to send
+Score reasons, one-click WhatsApp draft, email state, and the free audit in collapsible sections.
+
+![ClientHunter lead detail page — score reasons and outreach drafts, contact details blurred](screenshots/03-lead-detail.png)
 
 ---
 
 ## 🎬 Demo video
 
-A short walkthrough of the real product — searching, scoring, pipeline, and preparing outreach — is shared with this showcase and on LinkedIn. *(Video file: `clienthunter-demo.mp4`, added alongside the screenshots.)*
+▶️ **[Watch the demo video — `clienthunter-demo.mp4`](clienthunter-demo.mp4)**
+
+A 58-second real screen recording of the product in use: searching and filtering leads, the pipeline stages, opening a lead, and preparing the WhatsApp message and free audit. Contact details are blurred throughout.
 
 ---
 
