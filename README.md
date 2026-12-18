@@ -16,7 +16,7 @@
 
 **Map + Social discovery · Lead scoring with reasons · Mini-CRM pipeline · One-click outreach drafts**
 
-🌐 **Live portfolio:** [https://jawad-portfolio-nine.vercel.app](https://jawad-portfolio-nine.vercel.app)
+🌐 **Live portfolio:** [https://jawadulbahar.vercel.app](https://jawadulbahar.vercel.app)
 
 </div>
 
