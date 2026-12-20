@@ -10,7 +10,7 @@
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 [![OpenStreetMap](https://img.shields.io/badge/Data-OpenStreetMap-7EBC6F?logo=openstreetmap&logoColor=white)](https://www.openstreetmap.org/)
-[![Tests](https://img.shields.io/badge/Tests-81%20Passing-brightgreen?logo=pytest&logoColor=white)](#-quality--testing)
+[![Tests](https://img.shields.io/badge/Tests-94%20Passing-brightgreen?logo=pytest&logoColor=white)](#-quality--testing)
 [![Status](https://img.shields.io/badge/Status-Private%20Product-blueviolet)](#-source-code)
 [![Manual Review](https://img.shields.io/badge/Outreach-Manual%20Review%20Only-orange)](#-guardrails-by-design)
 
@@ -119,7 +119,7 @@ A 58-second real screen recording of the product in use: searching and filtering
 
 ### 🧪 Quality & testing
 
-**81 unit tests passing**, covering search, scoring, the quality gate, outreach wording, social discovery, email validation, pipeline behaviour, do-not-contact suppression, filters, and UI wording.
+**94 unit tests passing**, covering search, scoring, the quality gate, outreach wording, social discovery, email validation, pipeline behaviour, do-not-contact suppression, filters, and UI wording.
 
 ---
 
