@@ -159,7 +159,7 @@ Interested in the source code, a live demo, or a website/software project for yo
 
 **Jawad Ul Bahar | Full-Stack AI Developer | Python • React • AI Automation | SQL & MongoDB**
 
-Higher Diploma in Software Engineering, Aptech · Based in Karachi, working with local and international clients
+Higher Diploma in Software Engineering, Aptech · Based in Karachi, open to local and remote work
 
 *Let's build something together that turns your visitors into customers.*
 
